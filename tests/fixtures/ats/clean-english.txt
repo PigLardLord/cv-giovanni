@@ -62,7 +62,7 @@ Projects and Practice
 PrestoCV · creator and sole maintainer · open source · prestocv.app
 SwiftUI app for iPhone and iPad in 6 languages; no account, no tracking.
 
-AI-driven development · Claude Code and others · since 2025 · mentored 2 developers
+AI-driven development · Claude Code · since 2025 · mentored 2 developers
 Built a harness of rules, agent roles and automated checks: agents write and
 review the code, a person decides every merge.
 

@@ -72,7 +72,7 @@
     },
     {
       "name": "AI-driven development",
-      "note": "Claude Code and others · since 2025 · mentored 2 developers",
+      "note": "Claude Code · since 2025 · mentored 2 developers",
       "highlights": [
         "Built a harness of rules, agent roles and automated checks: agents write and review the code, a person decides every merge."
       ]

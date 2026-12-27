@@ -72,7 +72,7 @@
     },
     {
       "name": "Entwicklung mit KI-Agenten",
-      "note": "Claude Code und weitere · seit 2025 · Mentor für 2 Entwickler",
+      "note": "Claude Code · seit 2025 · Mentor für 2 Entwickler",
       "highlights": [
         "Harness aus Regeln, Agentenrollen und automatischen Prüfungen aufgebaut: Agenten schreiben und prüfen den Code, über jeden Merge entscheidet ein Mensch."
       ]
