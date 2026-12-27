@@ -495,6 +495,7 @@ export class ProvenanceCheck {
     const ENTRIES = [
       ['education', 'degree', ['school', 'credits'], ['period'], ['degree', 'description']],
       ['certifications', 'certification', ['issuer', 'year', 'url'], [], ['name', 'description']],
+      ['projects', 'project', ['url'], [], ['name', 'note']],
       ['languages', 'language', [], [], ['name', 'level']]
     ];
     for (const [key, what, kept, dated, wordedFields] of ENTRIES) {

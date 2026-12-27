@@ -20,6 +20,7 @@ describe('a clean document, as the artefact actually extracts', () => {
     expect(cv.languages).toEqual(['en']);
     expect(cv.sections.map((section) => section.section)).toEqual([
       'experience',
+      'projects',
       'skills',
       'education',
       'languages',
@@ -74,9 +75,9 @@ describe('a clean document, as the artefact actually extracts', () => {
   test('each skill category keeps its own list', () => {
     expect(cv.skills.map((group) => group.category)).toEqual([
       'iOS',
-      'Android',
+      'Architecture and practices',
       'Delivery',
-      'Architecture and practices'
+      'Android'
     ]);
     expect(cv.skills[0].items).toContain('Swift');
     // Split on `,` and `·` only: on `/` this would shatter into halves that are not skills.
@@ -212,14 +213,22 @@ describe('the printed page, in the order poppler reads it', () => {
 
   // A role's achievements run up to the next role's header, whichever side of its period that header is.
   test.each([
-    'page-print-general-en-technical',
-    'frozen-print-general-en-spotlight',
-    'frozen-print-general-en-nerd'
-  ])('%s: the achievements before the next header belong to the role above', (fixture) => {
+    [
+      'page-print-general-en-technical',
+      ['Built Cortado MDM for iOS in SwiftUI', 'moved most logic from YAML']
+    ],
+    [
+      'frozen-print-general-en-spotlight',
+      ['Earlier products, 2018–2023', 'mentoring 2 developers in it;']
+    ],
+    [
+      'frozen-print-general-en-nerd',
+      ['Earlier products, 2018–2023', 'mentoring 2 developers in it;']
+    ]
+  ])('%s: the achievements before the next header belong to the role above', (fixture, written) => {
     const [first, second] = parse(fixture).experience;
 
-    expect(first.bodyText).toContain('Earlier products, 2018–2023');
-    expect(first.bodyText).toContain('mentoring 2 developers in it;');
+    for (const achievement of written) expect(first.bodyText).toContain(achievement);
     expect(first.bodyText).not.toContain('Mobile Developer at Apparound');
     expect(first.bodyText).not.toContain('September 2015');
     expect(second.bodyText).toContain('B2B sales-automation platform');
@@ -337,25 +346,30 @@ describe('the printed page, in the order poppler reads it', () => {
     ]);
   });
 
+  const FROZEN = {
+    iOS: 'Swift Package Manager',
+    Android: 'DevicePolicyManager',
+    Delivery: 'code signing and provisioning',
+    'Architecture and practices': 'agentic development'
+  };
+  const PUBLISHED = {
+    iOS: 'Foundation Models',
+    'Architecture and practices': 'AI agent workflows',
+    Delivery: 'code signing and provisioning',
+    Android: 'DevicePolicyManager'
+  };
+
   test.each([
-    'page-print-general-en-technical',
-    'frozen-print-general-en-spotlight',
-    'frozen-print-general-en-nerd'
+    ['page-print-general-en-technical', PUBLISHED],
+    ['frozen-print-general-en-spotlight', FROZEN],
+    ['frozen-print-general-en-nerd', FROZEN]
   ])(
     '%s: "Category — items" keeps each list with its category, across wrapped lines',
-    (fixture) => {
+    (fixture, written) => {
       const cv = parse(fixture);
 
-      expect(cv.skills.map((group) => group.category)).toEqual([
-        'iOS',
-        'Android',
-        'Delivery',
-        'Architecture and practices'
-      ]);
-      expect(cv.skills[0].items).toContain('Swift Package Manager');
-      expect(cv.skills[1].items).toContain('DevicePolicyManager');
-      expect(cv.skills[2].items).toContain('code signing and provisioning');
-      expect(cv.skills[3].items).toContain('agentic development');
+      expect(cv.skills.map((group) => group.category)).toEqual(Object.keys(written));
+      cv.skills.forEach((group) => expect(group.items).toContain(written[group.category]));
     }
   );
 });

@@ -47,6 +47,11 @@ export const SECTIONS = {
       'Percorso professionale'
     ]
   },
+  projects: {
+    en: ['Projects', 'Projects and Practice', 'Personal Projects', 'Open Source'],
+    de: ['Projekte', 'Projekte und Praxis', 'Eigene Projekte'],
+    it: ['Progetti', 'Progetti personali']
+  },
   education: {
     en: ['Education', 'Academic Background', 'Qualifications', 'Academic Qualifications'],
     de: ['Ausbildung', 'Studium', 'Schulbildung', 'Akademischer Werdegang'],

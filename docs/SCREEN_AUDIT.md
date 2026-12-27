@@ -88,14 +88,14 @@ border no thinner than the secondary's (#119).
 
 | Layout | Width | Rings |
 |---|---:|---|
-| nerd | 1280px | 22 controls, worst 11.14:1 (Profile) |
-| nerd | 820px | 22 controls, worst 10.71:1 (Profile) |
-| nerd | 390px | 22 controls, worst 11.16:1 (Profile) |
-| nerd | 320px | 22 controls, worst 10.71:1 (Profile) |
-| technical | 1280px | 8 controls, worst 6.75:1 (Nerd Mode) |
-| technical | 820px | 8 controls, worst 6.75:1 (Nerd Mode) |
-| technical | 390px | 8 controls, worst 6.75:1 (Nerd Mode) |
-| technical | 320px | 8 controls, worst 6.75:1 (Nerd Mode) |
+| nerd | 1280px | 24 controls, worst 11.14:1 (Profile) |
+| nerd | 820px | 24 controls, worst 10.71:1 (Profile) |
+| nerd | 390px | 24 controls, worst 11.16:1 (Profile) |
+| nerd | 320px | 24 controls, worst 10.71:1 (Profile) |
+| technical | 1280px | 9 controls, worst 6.75:1 (Nerd Mode) |
+| technical | 820px | 9 controls, worst 6.75:1 (Nerd Mode) |
+| technical | 390px | 9 controls, worst 6.75:1 (Nerd Mode) |
+| technical | 320px | 9 controls, worst 6.75:1 (Nerd Mode) |
 
 Every control a keyboard reaches is focused with Tab, in order from the top of the page, and its ring read
 from a screenshot (#111): along its straight edges, each ring pixel against the pixel just outside the ring and

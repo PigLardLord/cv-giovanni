@@ -51,6 +51,7 @@ import { SEPARATOR_GLYPHS, WORD_CHARACTER, periodEnds } from '../domain/Separato
 const SECTIONS = [
   'profile',
   'experience',
+  'projects',
   'skills',
   'certifications',
   'education',
@@ -474,6 +475,24 @@ export class SwiftSourceLayout {
           { trailing: list(role.highlights) }
         )
       )
+    );
+  }
+
+  projects(data) {
+    return this.collection(
+      'projects',
+      'Project',
+      list(data.projects).map((project) => {
+        const url = clean(project.url);
+        return this.call(
+          'Project',
+          [
+            ['name', project.name, url ? { element: 'a', href: url } : {}],
+            ['note', project.note]
+          ],
+          { trailing: list(project.highlights) }
+        );
+      })
     );
   }
 

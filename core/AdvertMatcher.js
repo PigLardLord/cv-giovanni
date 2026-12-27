@@ -218,6 +218,11 @@ export class AdvertMatcher {
         job.summary,
         ...(job.highlights || [])
       ]),
+      ...(document.projects || []).flatMap((project) => [
+        project.name,
+        project.note,
+        ...(project.highlights || [])
+      ]),
       ...document.skills.flatMap((group) => [
         group.category,
         ...group.items.map((item) => item.name)

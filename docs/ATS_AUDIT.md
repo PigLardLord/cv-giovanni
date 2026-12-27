@@ -63,7 +63,7 @@ Regenerate with `npm run audit:ats`.
 
 1 artefact, 1 distinct stream.
 
-- `00f7d36aa8e2` — generated/giovanni-trovato-general-en-technical.pdf
+- `616a92864f90` — generated/giovanni-trovato-general-en-technical.pdf
 
 
 A layout-aware read recovers the same structure everywhere, so no column is being serialised.

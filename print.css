@@ -183,6 +183,10 @@ body {
   order: 3 !important;
 }
 
+.projects-section {
+  order: 3 !important;
+}
+
 .skills-spotlight {
   order: 4 !important;
 }
@@ -488,6 +492,7 @@ section {
 .skills-spotlight,
 .education-section,
 .certifications-section,
+.projects-section,
 .languages-section,
 .interests-section {
   break-inside: avoid !important;
@@ -895,4 +900,25 @@ body[data-layout='technical'] .section-title::before {
 
 body[data-layout='technical'] .skill-category {
   color: #1e40af !important;
+}
+
+.projects-section .job-header a {
+  color: inherit !important;
+  text-decoration: none !important;
+  border: 0 !important;
+}
+
+.projects-section .job-title,
+.project-note {
+  display: inline !important;
+}
+
+.project-note::before {
+  content: ' · ';
+}
+
+.project-note {
+  font-size: 10pt !important;
+  line-height: 1.4 !important;
+  color: #1f2937 !important;
 }

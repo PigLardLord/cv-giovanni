@@ -6,9 +6,9 @@ trovato.giovanni@gmail.com · +39 329 8484 046
 github.com/PigLardLord · linkedin.com/in/piglardlord · piglardlord.github.io/cv-giovanni
 EU citizen · no work permit needed in Germany
 
-Senior iOS engineer with 11+ years in native mobile development, 8 of them at
-Cortado Mobile Solutions. Builds its mobile device management (MDM) client for
-iOS in SwiftUI, and its Android client since 2025.
+Senior iOS Engineer with 11+ years in native mobile development, 8 of them in
+mobile device management (MDM). AI-driven development since 2025. Creator of
+PrestoCV, an open-source SwiftUI app on the App Store.
 
 Professional Experience
 
@@ -16,67 +16,78 @@ iOS Developer
 Cortado Mobile Solutions · Berlin (remote)
 August 2018 – November 2026 (8 years, 4 months)
 
-Enterprise mobility and device management, in a mobile team of 2 since 2020.
-Owns the iOS client's architecture and its internal releases.
-Cortado MDM for iOS, built in SwiftUI from its first commit in 2020: Clean
-Architecture, TDD, Live Activities, App Intents.
-ezeep Blue for iOS, 2020–2023: rewrote it in SwiftUI in a team of 2.
-Cortado MDM for Android, 2025: Compose on most screens; test runtime from a
-July 2026 peak of 37.7 to 5.2 minutes.
-Earlier products, 2018–2023: moved Workplace and Teamplace to Swift and Combine;
-NFCReader, sole author.
-Across products: CI/CD, code signing and provisioning, App Store and Google Play
-releases.
-Software bill of materials (SBOM) and security scans.
-Agentic development since 2025, mentoring 2 developers in it; Cortado's Android
-Enterprise Partner Program certification.
+Enterprise mobility and device management, in a cross-functional Scrum team. Led
+the iOS architecture in a team of 2 and ran the internal releases.
+Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with Clean
+Architecture and TDD.
+Came up with and built its Dynamic Island download tracking (Live Activities);
+built App Intents to manage apps from Siri and Shortcuts.
+Built ezeep Blue, a cloud printing app, from scratch in Swift and SwiftUI
+(2020–2023), replacing the on-premises ThinPrint app.
+Sole author of NFCReader, behind ezeep's pull printing: tapping the printer's
+NFC tag releases the job, so private pages never sit in the tray.
+Moved file-sharing apps Workplace and Teamplace to Swift and Combine.
+Wrote the iOS GitLab CI/CD pipeline from scratch, later the base for Android's;
+both ran security scans.
+Managed code signing, provisioning, App Store and Google Play releases.
+Maintained the Android MDM client, a device policy controller (DPC), for about a
+year and migrated its entire UI from XML to Jetpack Compose.
+Wrote about 80% of its 5308 tests; cut their runtime from a 37.7-minute peak to
+5.2 by removing repeated setup and needless framework loading.
+Reworked its pipeline: added software bill of materials (SBOM) generation, moved
+most logic from YAML and fastlane into tested scripts.
 
 Mobile Developer
 Apparound · Pisa, Italy
 September 2015 – July 2018 (2 years, 11 months)
 
 B2B sales-automation platform for enterprise field sales teams.
-Built offline-first Android features that kept field sales teams working without
-a connection.
-
-Created a reusable UI component library for the Android client, cutting
-duplicate work on new screens, and worked on its UI/UX redesign.
+Built offline-first Android features and a reusable UI component library.
 
 Mobile Developer Intern
 Marte 5 · Livorno, Italy
 May 2015 – August 2015 (4 months)
 
-Built production Android augmented-reality applications for manufacturing and
-automotive clients using Java, Vuforia and Wikitude.
+Production Android augmented-reality apps with Java, Vuforia and Wikitude.
 
 IT System Administrator
 Compusoft · Modica, Italy
 May 2010 – November 2014 (4 years, 7 months)
 
-Company networks, servers, NAS and security systems; the company website;
-business applications on Microsoft Access.
+Networks, servers, NAS, security systems, website, Microsoft Access apps.
+
+Projects and Practice
+
+PrestoCV · creator and sole maintainer · open source · prestocv.app
+SwiftUI app for iPhone and iPad in 6 languages; no account, no tracking.
+
+AI-driven development · Claude Code and other agents · since 2025 · mentored 2 developers
+Built a harness of rules, agent roles and automated checks: agents write and
+review the code, a person decides every merge.
 
 Core Technologies
 
 iOS
 
 Swift, SwiftUI, UIKit, Combine, Swift concurrency,
-Objective-C, XCTest, XCUITest, App Intents,
-Live Activities, Swift Package Manager
+Objective-C, XCTest, XCUITest, App Intents, Live
+Activities, Core NFC, Foundation Models
+
+Architecture and practices
+
+Clean Architecture, MVVM, modularisation, dependency
+injection, TDD, REST APIs, AI agent workflows, Claude
+Code
+
+Delivery
+
+Swift Package Manager, GitLab CI/CD, Xcode Cloud,
+fastlane, code signing and provisioning, TestFlight,
+App Store Connect, Google Play Console, SBOM
 
 Android
 
 Kotlin, Jetpack Compose, DevicePolicyManager
-
-Delivery
-
-GitLab CI/CD, fastlane, code signing and provisioning,
-TestFlight, App Store Connect, Google Play Console, SBOM
-
-Architecture and practices
-
-Clean Architecture, MVVM, modularisation,
-REST APIs, TDD, agentic development, Claude Code
 
 Education
 
@@ -94,5 +105,5 @@ German: A1 (CEFR), self-study
 
 Certifications
 
-Android Enterprise Expert (Associate, Professional) – Google (2026)
 iOS Lead Essentials (TDD, Clean Architecture) – Essential Developer (2024)
+Android Enterprise Expert (Associate, Professional) – Google (2026)
