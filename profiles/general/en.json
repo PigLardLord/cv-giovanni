@@ -5,13 +5,13 @@
   "location": "Bad Liebenstein, Thuringia, Germany",
   "email": "trovato.giovanni@gmail.com",
   "phone": "+39 329 8484 046",
-  "availability": "Remote only · available from November 2026",
+  "availability": "Remote only · available immediately",
   "workAuthorisation": "EU citizen · no work permit needed in Germany",
-  "profile": "Senior iOS engineer with 11+ years in native mobile development, 8 of them at Cortado Mobile Solutions. Builds its mobile device management (MDM) client for iOS in SwiftUI, and its Android client since 2025.",
+  "profile": "Senior iOS Engineer with 11+ years in native mobile development, 8 of them in mobile device management (MDM). Leads iOS architecture. Creator of PrestoCV, a SwiftUI app on the App Store. AI-driven development since 2025.",
   "career_highlights": [
     "Cortado MDM for iOS: ~30k downloads, 4 App Store Connect crash reports since 2021",
-    "ezeep Blue for iOS: ~300k downloads since its 2020 release",
-    "Cortado MDM for Android, 2026: 1040 → 5308 tests, branch coverage 14% → 83%"
+    "Cortado MDM for Android, 2026: tests 7 times faster, from a 37.7-minute peak to 5.2 minutes",
+    "The same client: 1040 → 5308 tests, branch coverage 14% → 83%"
   ],
   "asOf": "2026-09",
   "relevant_experience": [
@@ -20,15 +20,18 @@
       "company": "Cortado Mobile Solutions",
       "location": "Berlin (remote)",
       "period": "August 2018 – November 2026",
-      "summary": "Enterprise mobility and device management, in a mobile team of 2 since 2020. Owns the iOS client's architecture and its internal releases.",
+      "summary": "Enterprise mobility and device management, in a cross-functional Scrum team. Led the iOS architecture, modularisation and testing in a team of 2.",
       "highlights": [
-        "Cortado MDM for iOS, built in SwiftUI from its first commit in 2020: Clean Architecture, TDD, Live Activities, App Intents.",
-        "ezeep Blue for iOS, 2020–2023: rewrote it in SwiftUI in a team of 2.",
-        "Cortado MDM for Android, 2025: Compose on most screens; test runtime from a July 2026 peak of 37.7 to 5.2 minutes.",
-        "Earlier products, 2018–2023: moved Workplace and Teamplace to Swift and Combine; NFCReader, sole author.",
-        "Across products: CI/CD, code signing and provisioning, App Store and Google Play releases.",
-        "Software bill of materials (SBOM) and security scans.",
-        "Agentic development since 2025, mentoring 2 developers in it; Cortado's Android Enterprise Partner Program certification."
+        "Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with a modular Clean Architecture and TDD.",
+        "Came up with and built its Dynamic Island download tracking (Live Activities); built App Intents to manage apps from Siri and Shortcuts.",
+        "Built ezeep Blue, a cloud printing app, from scratch in SwiftUI (2020–2023): ~300k downloads, replacing the on-premises ThinPrint app.",
+        "Sole author of NFCReader, behind ezeep's pull printing: tapping the printer's NFC tag releases the job, so private pages never sit in the tray.",
+        "Moved file-sharing apps Workplace and Teamplace to Swift and Combine.",
+        "Wrote the iOS GitLab CI/CD pipeline from scratch, later the base for Android's; both ran security scans.",
+        "Shipped about 2 internal builds a week to TestFlight, the source of App Store releases, and Google Play alpha; managed code signing.",
+        "Maintained the Android MDM client, a device policy controller (DPC), for about a year and migrated its entire UI from XML to Jetpack Compose.",
+        "Wrote about 80% of its 5308 tests; sped up every run by removing repeated setup and needless framework loading.",
+        "Reworked its pipeline: added software bill of materials (SBOM) generation, moved most logic from YAML and fastlane into tested scripts."
       ]
     },
     {
@@ -36,10 +39,9 @@
       "company": "Apparound",
       "location": "Pisa, Italy",
       "period": "September 2015 – July 2018",
-      "summary": "B2B sales-automation platform for enterprise field sales teams.",
+      "summary": "Sales app used by Vodafone and Allianz; Gartner Magic Quadrant since 2018.",
       "highlights": [
-        "Built offline-first Android features that kept field sales teams working without a connection.",
-        "Created a reusable UI component library for the Android client, cutting duplicate work on new screens, and worked on its UI/UX redesign."
+        "Built offline-first Android features and a reusable UI component library."
       ]
     },
     {
@@ -47,7 +49,7 @@
       "company": "Marte 5",
       "location": "Livorno, Italy",
       "period": "May 2015 – August 2015",
-      "summary": "Built production Android augmented-reality applications for manufacturing and automotive clients using Java, Vuforia and Wikitude.",
+      "summary": "Production Android augmented-reality apps with Java, Vuforia and Wikitude.",
       "highlights": []
     },
     {
@@ -56,7 +58,24 @@
       "location": "Modica, Italy",
       "period": "May 2010 – November 2014",
       "highlights": [],
-      "summary": "Company networks, servers, NAS and security systems; the company website; business applications on Microsoft Access."
+      "summary": "Networks, servers, NAS, security systems, website, Microsoft Access apps."
+    }
+  ],
+  "projects": [
+    {
+      "name": "PrestoCV",
+      "note": "creator and sole maintainer · open source · prestocv.app",
+      "url": "https://prestocv.app",
+      "highlights": [
+        "Builds and releases it alone on the App Store: SwiftUI, in 6 languages."
+      ]
+    },
+    {
+      "name": "AI-driven development",
+      "note": "Claude Code · since 2025 · mentored 2 developers",
+      "highlights": [
+        "Built a harness of rules, agent roles and automated checks: agents write and review the code, a person decides every merge."
+      ]
     }
   ],
   "education": [
@@ -107,21 +126,39 @@
           "name": "Live Activities"
         },
         {
-          "name": "Swift Package Manager"
+          "name": "Core NFC"
+        },
+        {
+          "name": "Foundation Models"
         }
       ]
     },
     {
-      "category": "Android",
+      "category": "Architecture and practices",
       "items": [
         {
-          "name": "Kotlin"
+          "name": "Clean Architecture"
         },
         {
-          "name": "Jetpack Compose"
+          "name": "MVVM"
         },
         {
-          "name": "DevicePolicyManager"
+          "name": "modularisation"
+        },
+        {
+          "name": "dependency injection"
+        },
+        {
+          "name": "TDD"
+        },
+        {
+          "name": "REST APIs"
+        },
+        {
+          "name": "AI agent workflows"
+        },
+        {
+          "name": "Claude Code"
         }
       ]
     },
@@ -129,7 +166,13 @@
       "category": "Delivery",
       "items": [
         {
+          "name": "Swift Package Manager"
+        },
+        {
           "name": "GitLab CI/CD"
+        },
+        {
+          "name": "Xcode Cloud"
         },
         {
           "name": "fastlane"
@@ -152,28 +195,16 @@
       ]
     },
     {
-      "category": "Architecture and practices",
+      "category": "Android",
       "items": [
         {
-          "name": "Clean Architecture"
+          "name": "Kotlin"
         },
         {
-          "name": "MVVM"
+          "name": "Jetpack Compose"
         },
         {
-          "name": "modularisation"
-        },
-        {
-          "name": "REST APIs"
-        },
-        {
-          "name": "TDD"
-        },
-        {
-          "name": "agentic development"
-        },
-        {
-          "name": "Claude Code"
+          "name": "DevicePolicyManager"
         }
       ]
     }
@@ -194,16 +225,16 @@
   ],
   "certifications": [
     {
-      "name": "Android Enterprise Expert (Associate, Professional)",
-      "issuer": "Google",
-      "year": 2026,
-      "url": "https://androidenterprise.exceedlms.com/student/award/zAefp6qrpzWEb5kgEKVb7bah"
-    },
-    {
       "name": "iOS Lead Essentials (TDD, Clean Architecture)",
       "issuer": "Essential Developer",
       "year": 2024,
       "url": "https://academy.essentialdeveloper.com/achievements/cc210373-d44f-4345-aff2-a1402b5104d4"
+    },
+    {
+      "name": "Android Enterprise Expert (Associate, Professional)",
+      "issuer": "Google",
+      "year": 2026,
+      "url": "https://androidenterprise.exceedlms.com/student/award/zAefp6qrpzWEb5kgEKVb7bah"
     }
   ],
   "interests": [

@@ -3,6 +3,7 @@
 # only when it is right: a misspelling added here is a misspelling nobody catches again.
 agentic # agentic development, newer than the dictionary
 Agentic # Agentic Development, the headline's subtitle
+Allianz # company
 APIs
 Apparound # employer
 backend # one word, as the CV names it (#230)
@@ -15,10 +16,13 @@ Cortado's # employer, possessive
 degli # Università degli Studi
 DevicePolicyManager # Android API
 di # Università degli Studi di
+DPC # device policy controller
 ECTS # European Credit Transfer and Accumulation System: a degree's credits
 ezeep # ezeep Blue, product
+ezeep's # ezeep, product, possessive
 fastlane # tool, as its makers write it
 Fastlane # tool
+Gartner # analyst firm
 GitLab # product
 Gradle # tool
 IoT
@@ -33,22 +37,29 @@ Modica # city
 MVVM # model-view-viewmodel
 NAS # network-attached storage
 NFCReader # product
+prestocv # prestocv.app, the product's address
+PrestoCV # product
 Robolectric # tool
 rollout # staged rollout, as app stores write it
 RxSwift # framework
 SBOM # software bill of materials
+Siri # product
 SPM # Swift Package Manager
 Studi # Università degli Studi
 SwiftUI # framework
 Teamplace # product
 TestFlight # product
+ThinPrint # product
 Thuringia # German state
 Trovato # surname
 UI
 UIKit # framework
 Università # Università degli Studi
 UX
+Vodafone # company
 Vuforia # product
 Wikitude # product
+Xcode # Xcode Cloud, product
 XCTest # framework
 XCUITest # framework
+YAML # file format

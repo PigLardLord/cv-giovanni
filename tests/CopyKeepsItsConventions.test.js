@@ -42,7 +42,11 @@ const KNOWN = new Set([
   'EU',
   'CV',
   'NAS',
-  'REST'
+  'REST',
+  'AI',
+  'NFC',
+  'XML',
+  'YAML'
 ]);
 const ACRONYM = /(?<![\w/])[A-Z]{2,}(?:\/[A-Z]{2,})?s?(?![\w/])/g;
 

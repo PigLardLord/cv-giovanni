@@ -34,6 +34,7 @@ export function proseOf(profile) {
       role.description,
       ...(role.highlights ?? [])
     ]),
+    ...(profile.projects ?? []).flatMap((project) => project.highlights ?? []),
     ...(profile.certifications ?? []).map((certification) => certification.description),
     ...(profile.education ?? []).map((degree) => degree.description)
   ]

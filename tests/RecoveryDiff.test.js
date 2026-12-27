@@ -99,7 +99,8 @@ describe('the artefact this repository actually ships', () => {
 describe('each defect shows up as its own kind of damage', () => {
   test('a torn category is partial, and leaves two categories nobody wrote', () => {
     const diff = diffOf('orphan-category');
-    const architecture = diff.skills[diff.skills.length - 1];
+    const architecture =
+      diff.skills[document.skills.findIndex((group) => group.category.startsWith('Architecture'))];
 
     expect(architecture.category).toBe('partial');
     expect(diff.unexpected.skillCategories).toEqual(['Architecture &', 'practices']);
@@ -554,7 +555,7 @@ describe('an entry is matched to the one written by what it says, not by where i
     });
 
     test('certifications printed in another order come back whole', () => {
-      const reordered = technical.replace(`${android}\n${ios}`, `${ios}\n${android}`);
+      const reordered = technical.replace(`${ios}\n${android}`, `${android}\n${ios}`);
 
       expect(reordered).not.toBe(technical);
       expect(diffOfText(reordered, profile).certifications).toEqual([

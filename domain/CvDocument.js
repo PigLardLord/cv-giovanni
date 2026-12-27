@@ -18,6 +18,7 @@ export class CvDocument {
     this.careerHighlights = data.career_highlights || [];
     this.skills = data.skills || [];
     this.experience = data.relevant_experience || [];
+    this.projects = data.projects || [];
     this.education = data.education || [];
     this.languages = data.languages || [];
     this.certifications = data.certifications || [];

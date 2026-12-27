@@ -60,6 +60,7 @@ const substance = (profile) =>
       job.company,
       ...(job.highlights || [])
     ]),
+    ...(profile.projects || []).flatMap((item) => [item.name, ...(item.highlights || [])]),
     ...(profile.education || []).flatMap((item) => [item.degree, item.school]),
     ...(profile.certifications || []).map((item) => item.name),
     ...(profile.skills || []).flatMap((group) => (group.items || []).map((item) => item.name)),

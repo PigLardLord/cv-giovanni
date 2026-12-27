@@ -1253,15 +1253,15 @@ describe('a tailored CV translated into German', () => {
     }
   );
 
-  // The German profile, written in German by a native speaker from the English one (#26), read as a translation of
-  // it: what it adds is "KI" — "AI" — where the English writes "agentic development". Nothing else is refused. This
-  // test changes when either profile does, which is the point: it is a translation's check on a real translation.
-  test('the repository’s German profile, as a translation of the English, adds only "KI"', () => {
+  // The German profile, read as a translation of the English one (#26). It used to add "KI", where the English wrote
+  // "agentic development"; the English names AI itself now, so nothing is refused. This test changes when either
+  // profile does, which is the point: it is a translation's check on a real translation.
+  test('the repository’s German profile, as a translation of the English, adds nothing', () => {
     const read = (path) => JSON.parse(readFileSync(new URL(`../${path}`, import.meta.url), 'utf8'));
     const en = read('profiles/general/en.json');
     const de = read('profiles/general/de.json');
     const sources = itself(en);
-    for (const key of ['education', 'certifications', 'languages']) {
+    for (const key of ['projects', 'education', 'certifications', 'languages']) {
       (en[key] || []).forEach((_, index) => (sources[`${key}[${index}]`] = `${key}[${index}]`));
     }
 
@@ -1272,9 +1272,7 @@ describe('a tailored CV translated into German', () => {
       language: 'de'
     });
 
-    expect(new Set(failures.map(({ reason }) => reason))).toEqual(
-      new Set(['names "KI-Agenten", which its source does not'])
-    );
+    expect(failures.map(({ reason }) => reason)).toEqual([]);
   });
 
   // #292: German capitalises every noun, so a technology a German advert names in a plain capital read as any noun.

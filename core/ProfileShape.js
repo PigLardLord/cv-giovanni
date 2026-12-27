@@ -44,6 +44,15 @@ export const PROFILE = group('Profile', {
       highlights: list('Highlights', text('Highlight', { required: true, multiline: true }))
     })
   ),
+  projects: list(
+    'Projects',
+    group('Project', {
+      name: text('Name', { required: true }),
+      note: text('Note'),
+      url: address('Address'),
+      highlights: list('Highlights', text('Highlight', { required: true, multiline: true }))
+    })
+  ),
   education: list(
     'Education',
     group('Degree', {
