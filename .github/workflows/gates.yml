@@ -49,6 +49,11 @@ jobs:
       - name: Tests
         run: npm test
 
+      # LinkedIn's copy of the CV is pasted by hand, since its terms forbid tools that write to it. Each run says in its
+      # summary which fields are left to paste, so a change to the CV never ends with LinkedIn forgotten.
+      - name: Say what is left to paste into LinkedIn
+        run: npm run --silent linkedin >> "$GITHUB_STEP_SUMMARY"
+
       # The CV a recruiter downloads is the page, printed by Chrome (#144, #149). generate-pdfs exits 2 and writes
       # nothing when it finds no browser, and any exit but 0 fails the step. The runner image ships Chrome, and it
       # is not pinned: the print embeds only static TrueType faces, and the print audit below fails the run on a
