@@ -32,7 +32,7 @@ describe('a clean document, as the artefact actually extracts', () => {
     expect(cv.identity.name.value).toBe('Giovanni Trovato');
     expect(cv.identity.title.value).toBe('Senior iOS Engineer');
     expect(cv.identity.email.value).toBe('trovato.giovanni@gmail.com');
-    expect(cv.identity.phone.value).toBe('+393298484046');
+    expect(cv.identity.phone.value).toBe('+491732814970');
     expect(cv.identity.location.value).toBe('Bad Liebenstein, Thuringia, Germany');
   });
 
