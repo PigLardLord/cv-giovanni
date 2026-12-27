@@ -38,6 +38,10 @@ Change `profiles/general/en.json`, and nothing else by hand:
 LinkedIn's terms forbid tools that write to it, so that copy is pasted by hand. `copies/linkedin.json` remembers what
 was pasted, and every run of the gates says in its summary what is left.
 
+LinkedIn has room the printed CV does not. `copies/linkedin-longer.json` holds the texts written for it, by field;
+`null` keeps a field off LinkedIn. When the CV changes under one of them, `npm run linkedin` lists the field for
+review: read the longer text against the CV, correct it if it needs it, then `-- --done "<field>"`.
+
 ## Running it
 
 ```bash

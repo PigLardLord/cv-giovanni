@@ -1,1 +1,22 @@
-{}
+{
+  "Headline": {
+    "cv": "Senior iOS Engineer · Swift · SwiftUI · Enterprise Mobility · CI/CD · Agentic Development",
+    "text": " Senior iOS Engineer · Swift · SwiftUI · Enterprise Mobility (MDM) · CI/CD · Agentic Development · Creator of PrestoCV"
+  },
+  "About": {
+    "cv": "Senior iOS Engineer with 11+ years in native mobile development, 8 of them in mobile device management (MDM). Leads iOS architecture. Creator of PrestoCV, a SwiftUI app on the App Store. AI-driven development since 2025.\n\n• Cortado MDM for iOS: ~30k downloads, 4 App Store Connect crash reports since 2021\n• Cortado MDM for Android, 2026: tests 7 times faster, from a 37.7-minute peak to 5.2 minutes\n• The same client: 1040 → 5308 tests, branch coverage 14% → 83%",
+    "text": "Senior iOS engineer with 11+ years in native mobile development, 8 of them in mobile device management (MDM). Sometimes Android ;P\n\nAt Cortado I led the iOS architecture. A few results:\n• Cortado MDM for iOS, built from the first commit: ~30k downloads, 4 App Store Connect crash reports since 2021\n• ezeep Blue, co-developed from scratch in SwiftUI: ~300k downloads\n• Cortado MDM for Android: from 1040 to 5308 tests, running 7 times faster\n\nI am the creator of PrestoCV, an open source CV app that I build and release alone on the App Store: SwiftUI, 6 languages. prestocv.app\n\nSince 2025 I have worked with AI agents inside a harness of rules and automated checks: agents write and review the code, a person decides every merge.\n\nRemote only, available immediately.\nFull CV: piglardlord.github.io/cv-giovanni"
+  },
+  "Skills": {
+    "cv": "Swift\nSwiftUI\nUIKit\nCombine\nSwift concurrency\nObjective-C\nXCTest\nXCUITest\nApp Intents\nLive Activities\nCore NFC\nFoundation Models\nClean Architecture\nMVVM\nmodularisation\ndependency injection\nTDD\nREST APIs\nAI agent workflows\nClaude Code\nSwift Package Manager\nGitLab CI/CD\nXcode Cloud\nfastlane\ncode signing and provisioning\nTestFlight\nApp Store Connect\nGoogle Play Console\nSBOM\nKotlin\nJetpack Compose\nDevicePolicyManager",
+    "text": "Swift\nSwiftUI\niOS Development\nCore Data\nSwiftData\nCore NFC\nApp Intents\nActivityKit\nSwift Testing\nStoreKit\nFoundation Models\nClean Architecture\nFastlane\nSwift Package Manager\nTest Driven Development\nContinuous Integration and Continuous Delivery (CI/CD)\nKotlin\nUnit Testing\nUIKit\nMobile Device Management\nClaude Code\nJetpack Compose\nAgentic coding\nModel-view-viewmodel (MVVM)\nGitlab\nSwift Concurrency\nREST APIs\nXcode\nObjective-C\nCombine"
+  },
+  "Project: PrestoCV": {
+    "cv": "Address: https://prestocv.app\ncreator and sole maintainer · open source · prestocv.app\n• Builds and releases it alone on the App Store: SwiftUI, in 6 languages.",
+    "text": "Address: https://prestocv.app\nOpen source CV app for iPhone and iPad, written in SwiftUI. Creator and sole maintainer: I build it and release it alone on the App Store.\n\n• Write your CV once, export it as a PDF in several designs\n• First draft written on the device with Apple's Foundation Models, from a description in your own words\n• No account, no analytics, no server: CVs stay on the device\n• 6 languages: English, German, Spanish, French, Italian, Portuguese\n• Architecture rules checked automatically before each commit\n\nWebsite: prestocv.app\nCode: github.com/PigLardLord/PrestoCV"
+  },
+  "Education: Università degli Studi di Pisa": {
+    "cv": "Degree: First Level Professional Master's Programme in Mobile Applications Development\nDates: 2014–2016\n60 ECTS",
+    "text": "Degree: First Level Professional Master's Programme in Mobile Applications Development\nDates: 2014–2016\n60 ECTS"
+  }
+}
