@@ -48,7 +48,7 @@ Found and removed a redundant serialisation step that badly slowed calls to the
 configure, price, quote (CPQ) engine, while chasing another bug.
 Built offline-first Android features; modularised a large legacy codebase.
 
-Mobile Developer Intern
+Android Developer Intern
 Marte 5 · Livorno, Italy
 May 2015 – August 2015 (4 months)
 

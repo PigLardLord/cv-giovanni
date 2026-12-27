@@ -30,5 +30,13 @@
   "Education: Università degli Studi di Catania": {
     "cv": "Degree: BSc in Computer Engineering\nDates: 2009",
     "text": "Degree: BSc in Computer Engineering\nDates: 2009"
+  },
+  "Experience: Apparound": {
+    "cv": "Title: Mobile Developer\nDates: September 2015 – July 2018\nLocation: Pisa, Italy\nSales app used by Vodafone and Allianz; Gartner Magic Quadrant since 2018.\n\n• Found and removed a redundant serialisation step that badly slowed calls to the configure, price, quote (CPQ) engine, while chasing another bug.\n• Built offline-first Android features; modularised a large legacy codebase.",
+    "text": "Title: Mobile Developer\nDates: September 2015 – July 2018\nLocation: Pisa, Italy\nSales app used by Vodafone and Allianz; Gartner Magic Quadrant since 2018. Mainly on the Android client.\n\n• Found and removed a redundant serialisation step that badly slowed calls to the configure, price, quote (CPQ) engine, while chasing another bug.\n• Built offline-first features and the first version of the downloader, which fetched the content customers configured on the web: quotes, flyers, car configurator assets.\n• Maintained, modularised and optimised a large legacy codebase while adding new features.\n• Migrated the app's database from SQLite to SQLCipher, so its contents could no longer be read in plain text.\n• Taught colleagues a course on test-driven development (TDD) for Android, at the company's request.\n• Worked with the team on a reusable UI component library that cut duplicate code.\n• Fixed bugs and added minor features on iOS (Objective-C) and Windows Mobile (C#)."
+  },
+  "Experience: Marte 5": {
+    "cv": "Title: Android Developer Intern\nDates: May 2015 – August 2015\nLocation: Livorno, Italy\nAndroid augmented-reality apps (Vuforia, Wikitude); sole developer of a Bluetooth Low Energy (BLE) goods tracker, handed to Tertium Technology.",
+    "text": "Title: Android Developer Intern\nDates: May 2015 – August 2015\nLocation: Livorno, Italy\nConsultancy start-up focused on augmented reality (AR).\n\n• Sole developer of an Android app reading Bluetooth Low Energy (BLE) tags to track goods in logistics; its code was handed over to Tertium Technology.\n• Worked on Android AR apps with Java, Vuforia and Wikitude: wine labels that opened extra information, dinosaurs that came to life.\n• Built an Android app from scratch that rewarded music fans for going to concerts, also the final project of my Master's at the University of Pisa."
   }
 }
