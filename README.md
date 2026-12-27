@@ -24,6 +24,20 @@ A CV is `profile × locale × layout`.
 The page and the PDF share one DOM, one design and one set of words. The audits measure the printed file on paper
 and as a stranger's parser reads it, and the page on screen.
 
+## One source, every copy
+
+Change `profiles/general/en.json`, and nothing else by hand:
+
+| Copy         | How it follows                                                                              |
+| ------------ | ------------------------------------------------------------------------------------------- |
+| The web page | Published when a pull request merges                                                        |
+| The PDF      | Printed from the page in the same run                                                       |
+| LinkedIn     | `npm run linkedin` writes the fields that changed, ready to paste; `-- --done` remembers it |
+| PrestoCV     | Import the PDF in the app                                                                   |
+
+LinkedIn's terms forbid tools that write to it, so that copy is pasted by hand. `copies/linkedin.json` remembers what
+was pasted, and every run of the gates says in its summary what is left.
+
 ## Running it
 
 ```bash
