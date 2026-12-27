@@ -23,15 +23,15 @@
       "summary": "Mobile Device Management für Hunderte Firmenkunden und Zehntausende Geräte, in einem interdisziplinären Scrum-Team. Verantwortlich für iOS-Architektur, Modularisierung und Tests.",
       "highlights": [
         "Cortado MDM für iOS seit dem ersten Commit 2020 in SwiftUI entwickelt, mit modularer Clean Architecture und TDD.",
-        "Idee und Umsetzung der Dynamic-Island-Anzeige, mit der Nutzer Downloads im Hintergrund verfolgen (Live Activities); App Intents für Siri und Shortcuts.",
-        "ezeep Blue in SwiftUI neu entwickelt (2020–2023): eine App für Cloud-Druck mit rund 300.000 Downloads, als Ersatz für die On-Premises-App ThinPrint.",
+        "Idee und Umsetzung der Dynamic-Island-Anzeige, mit der Nutzer Downloads im Hintergrund verfolgen (Live Activities); App Intents für Siri und Shortcuts mitentwickelt.",
+        "ezeep Blue in SwiftUI von Grund auf mitentwickelt (2020–2023): eine App für Cloud-Druck mit rund 300.000 Downloads, als Ersatz für die On-Premises-App ThinPrint.",
         "NFCReader für das Pull Printing von ezeep allein entwickelt: Der NFC-Tag des Druckers gibt den Auftrag frei, private Seiten bleiben nie im Fach liegen.",
-        "Workplace und Teamplace, Apps zur Dateifreigabe, auf Swift und Combine umgestellt.",
+        "Filesharing-App Teamplace auf Swift und Combine umgestellt und erweitert.",
         "iOS-Pipeline in GitLab CI/CD von Grund auf geschrieben, später Basis für Android; beide mit Sicherheitsscans.",
         "Rund 2 interne Builds pro Woche für TestFlight, die Grundlage der App-Store-Releases, und Google Play Alpha; verantwortlich für Code Signing.",
         "Android-Client des MDM, einen Device Policy Controller (DPC), gepflegt und die gesamte UI von XML auf Jetpack Compose umgestellt.",
         "Rund 80% der 5.308 Tests geschrieben und sie 7-mal schneller gemacht, ohne wiederholtes Setup und unnötiges Laden des Frameworks.",
-        "Die Pipeline überarbeitet: Software Bill of Materials (SBOM) ergänzt, die meiste Logik aus YAML und fastlane in getestete Skripte verlagert."
+        "Deren Pipeline überarbeitet: die für die ISO-27001-Zertifizierung nötige Software Bill of Materials (SBOM) ergänzt, den Großteil der Logik in getestete Skripte verlagert."
       ]
     },
     {
@@ -41,7 +41,8 @@
       "period": "09/2015 – 07/2018",
       "summary": "Vertriebs-App, eingesetzt von Vodafone und Allianz; seit 2018 im Gartner Magic Quadrant.",
       "highlights": [
-        "Offline-first-Funktionen für Android und eine wiederverwendbare UI-Komponentenbibliothek entwickelt."
+        "Einen überflüssigen Serialisierungsschritt gefunden und entfernt, der Aufrufe der CPQ-Engine (Configure, Price, Quote) stark verlangsamte, bei der Suche nach einem anderen Fehler.",
+        "Offline-first-Funktionen für Android entwickelt; eine große Legacy-Codebasis modularisiert."
       ]
     },
     {
@@ -49,7 +50,7 @@
       "company": "Marte 5",
       "location": "Livorno, Italien",
       "period": "05/2015 – 08/2015",
-      "summary": "Augmented-Reality-Apps für Android im Produktiveinsatz, mit Java, Vuforia und Wikitude.",
+      "summary": "Augmented-Reality-Apps für Android (Vuforia, Wikitude); alleiniger Entwickler einer Bluetooth-Low-Energy-App (BLE) zur Warenverfolgung, an Tertium Technology übergeben.",
       "highlights": []
     },
     {
@@ -57,8 +58,7 @@
       "company": "Compusoft",
       "location": "Modica, Italien",
       "period": "05/2010 – 11/2014",
-      "highlights": [],
-      "summary": "Netzwerke, Server, NAS, Sicherheitssysteme, Website, Apps mit Microsoft Access."
+      "highlights": []
     }
   ],
   "projects": [
@@ -237,11 +237,7 @@
       "url": "https://androidenterprise.exceedlms.com/student/award/zAefp6qrpzWEb5kgEKVb7bah"
     }
   ],
-  "interests": [
-    "Robotik und IoT",
-    "Bergwandern",
-    "Strategiespiele"
-  ],
+  "interests": [],
   "social": [
     {
       "platform": "GitHub",

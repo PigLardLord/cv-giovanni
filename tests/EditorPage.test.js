@@ -12,6 +12,8 @@ const page = readFileSync(new URL('../editor.html', import.meta.url), 'utf8');
 const profile = JSON.parse(
   readFileSync(new URL('../profiles/general/en.json', import.meta.url), 'utf8')
 );
+// The published CV lists no interests, so these tests bring their own.
+profile.interests = ['Robotics and IoT', 'mountain hiking', 'strategy games'];
 const catalogue = {
   layouts: { nerd: 'Nerd Mode', spotlight: 'Impact Spotlight', technical: 'Technical Profile' }
 };

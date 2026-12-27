@@ -464,7 +464,7 @@ describe('an entry is matched to the one written by what it says, not by where i
     test('roles printed in another order come back whole, and break the chronology', () => {
       const reordered = technical
         .replace(cortado, '')
-        .replace('Wikitude.\n', `Wikitude.\n\n${cortado}`);
+        .replace('Tertium Technology.\n', `Tertium Technology.\n\n${cortado}`);
       const diff = diffOfText(reordered, profile);
 
       expect(reordered).not.toBe(technical);

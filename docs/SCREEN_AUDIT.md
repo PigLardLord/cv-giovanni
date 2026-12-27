@@ -88,10 +88,10 @@ border no thinner than the secondary's (#119).
 
 | Layout | Width | Rings |
 |---|---:|---|
-| nerd | 1280px | 24 controls, worst 11.14:1 (Profile) |
-| nerd | 820px | 24 controls, worst 10.71:1 (Profile) |
-| nerd | 390px | 24 controls, worst 11.16:1 (Profile) |
-| nerd | 320px | 24 controls, worst 10.71:1 (Profile) |
+| nerd | 1280px | 23 controls, worst 11.14:1 (Profile) |
+| nerd | 820px | 23 controls, worst 10.71:1 (Profile) |
+| nerd | 390px | 23 controls, worst 11.16:1 (Profile) |
+| nerd | 320px | 23 controls, worst 10.71:1 (Profile) |
 | technical | 1280px | 9 controls, worst 6.75:1 (Nerd Mode) |
 | technical | 820px | 9 controls, worst 6.75:1 (Nerd Mode) |
 | technical | 390px | 9 controls, worst 6.75:1 (Nerd Mode) |

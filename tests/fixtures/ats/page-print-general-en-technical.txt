@@ -27,13 +27,13 @@ thousands of devices, in a cross-functional Scrum team. Led the iOS
 architecture, modularisation and testing.
 Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with a
 modular Clean Architecture and TDD.
-Came up with and built Dynamic Island tracking, so users follow downloads
-in the background (Live Activities); built App Intents for Siri and Shortcuts.
-Built ezeep Blue from scratch in SwiftUI (2020–2023): a cloud printing app
-with ~300k downloads, replacing the on-premises ThinPrint app.
+Came up with and built Dynamic Island tracking of background downloads
+(Live Activities); co-built App Intents for Siri and Shortcuts.
+Co-developed ezeep Blue from scratch in SwiftUI (2020–2023): cloud
+printing, ~300k downloads, replacing the on-premises ThinPrint app.
 Sole author of NFCReader, behind ezeep's pull printing: tapping the
 printer's NFC tag releases the job, so private pages never sit in the tray.
-Moved file-sharing apps Workplace and Teamplace to Swift and Combine.
+Moved file-sharing app Teamplace to Swift and Combine, adding features.
 Wrote the iOS GitLab CI/CD pipeline from scratch, later the base for
 Android's; both ran security scans.
 Shipped about 2 internal builds a week to TestFlight, the source of App
@@ -42,22 +42,23 @@ Maintained the Android MDM client, a device policy controller (DPC), for
 about a year and migrated its entire UI from XML to Jetpack Compose.
 Wrote about 80% of its 5308 tests and made them 7 times faster, by
 removing repeated setup and needless framework loading.
-Reworked its pipeline: added software bill of materials (SBOM) generation,
-moved most logic from YAML and fastlane into tested scripts.
+Reworked its pipeline: added the software bill of materials (SBOM) needed
+for ISO 27001 certification, moved most logic into tested scripts.
 
 Mobile Developer
 Apparound · Pisa, Italy · September 2015 – July 2018 (2 years, 11 months)
 
 Sales app used by Vodafone and Allianz; Gartner Magic Quadrant since 2018.
-Built offline-first Android features and a reusable UI component library.
+Found and removed a redundant serialisation step that badly slowed calls
+to the configure, price, quote (CPQ) engine, while chasing another bug.
+Built offline-first Android features; modularised a large legacy codebase.
 Mobile Developer Intern
 Marte 5 · Livorno, Italy · May 2015 – August 2015 (4 months)
 
-Production Android augmented-reality apps with Java, Vuforia and Wikitude.
+Android augmented-reality apps (Vuforia, Wikitude); sole developer of a
+Bluetooth Low Energy (BLE) goods tracker, handed to Tertium Technology.
 IT System Administrator
 Compusoft · Modica, Italy · May 2010 – November 2014 (4 years, 7 months)
-
-Networks, servers, NAS, security systems, website, Microsoft Access apps.
 
 Projects and Practice
 PrestoCV · creator and sole maintainer · open source · prestocv.app
@@ -91,8 +92,5 @@ Languages
 Italian: native
 English: C1 (CEFR), working language since 2018
 German: A1 (CEFR), self-study
-
-Interests
-Robotics and IoT, mountain hiking, strategy games
 
 

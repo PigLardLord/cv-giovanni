@@ -28,7 +28,7 @@ const strings = (node, key = '') =>
       : [];
 
 /**
- * The acronyms a reader of this CV needs no expansion for: the trade's own, and "EU" and "IT". Every other acronym the
+ * The acronyms a reader of this CV needs no expansion for: the trade's own, and "EU", "IT" and "ISO". Every other acronym the
  * prose writes is spelled out where it first appears, as "mobile device management (MDM)" is.
  */
 const KNOWN = new Set([
@@ -40,6 +40,7 @@ const KNOWN = new Set([
   'APIs',
   'IT',
   'EU',
+  'ISO',
   'CV',
   'NAS',
   'REST',
