@@ -215,7 +215,7 @@ describe('the printed page, in the order poppler reads it', () => {
   test.each([
     [
       'page-print-general-en-technical',
-      ['Built Cortado MDM for iOS in SwiftUI', 'moved most logic from YAML']
+      ['Built Cortado MDM for iOS in SwiftUI', 'moved most logic into tested']
     ],
     [
       'frozen-print-general-en-spotlight',

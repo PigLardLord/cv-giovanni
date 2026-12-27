@@ -10,6 +10,8 @@ import { PROFILE, ProfileShape } from '../core/ProfileShape.js';
 const published = JSON.parse(
   readFileSync(new URL('../profiles/general/en.json', import.meta.url), 'utf8')
 );
+// The published CV lists no interests, so these tests bring their own.
+published.interests = ['Robotics and IoT', 'mountain hiking', 'strategy games'];
 const untouched = structuredClone(published);
 const find = (nodes, path) => {
   for (const node of nodes) {
