@@ -27,10 +27,10 @@ thousands of devices, in a cross-functional Scrum team. Led the iOS
 architecture, modularisation and testing.
 Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with a
 modular Clean Architecture and TDD.
-Came up with and built its Dynamic Island download tracking (Live
-Activities); built App Intents to manage apps from Siri and Shortcuts.
-Built ezeep Blue, a cloud printing app, from scratch in SwiftUI
-(2020–2023): ~300k downloads, replacing the on-premises ThinPrint app.
+Came up with and built Dynamic Island tracking, so users follow downloads
+in the background (Live Activities); built App Intents for Siri and Shortcuts.
+Built ezeep Blue from scratch in SwiftUI (2020–2023): a cloud printing app
+with ~300k downloads, replacing the on-premises ThinPrint app.
 Sole author of NFCReader, behind ezeep's pull printing: tapping the
 printer's NFC tag releases the job, so private pages never sit in the tray.
 Moved file-sharing apps Workplace and Teamplace to Swift and Combine.
@@ -40,8 +40,8 @@ Shipped about 2 internal builds a week to TestFlight, the source of App
 Store releases, and Google Play alpha; managed code signing.
 Maintained the Android MDM client, a device policy controller (DPC), for
 about a year and migrated its entire UI from XML to Jetpack Compose.
-Wrote about 80% of its 5308 tests; sped up every run by removing
-repeated setup and needless framework loading.
+Wrote about 80% of its 5308 tests and made them 7 times faster, by
+removing repeated setup and needless framework loading.
 Reworked its pipeline: added software bill of materials (SBOM) generation,
 moved most logic from YAML and fastlane into tested scripts.
 

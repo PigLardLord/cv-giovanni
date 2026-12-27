@@ -23,14 +23,14 @@
       "summary": "Mobile Device Management für Hunderte Firmenkunden und Zehntausende Geräte, in einem interdisziplinären Scrum-Team. Verantwortlich für iOS-Architektur, Modularisierung und Tests.",
       "highlights": [
         "Cortado MDM für iOS seit dem ersten Commit 2020 in SwiftUI entwickelt, mit modularer Clean Architecture und TDD.",
-        "Idee und Umsetzung der Download-Anzeige in der Dynamic Island (Live Activities); App Intents zur Verwaltung von Apps über Siri und Shortcuts.",
-        "ezeep Blue, eine App für Cloud-Druck, in SwiftUI neu entwickelt (2020–2023): rund 300.000 Downloads, als Ersatz für die On-Premises-App ThinPrint.",
+        "Idee und Umsetzung der Dynamic-Island-Anzeige, mit der Nutzer Downloads im Hintergrund verfolgen (Live Activities); App Intents für Siri und Shortcuts.",
+        "ezeep Blue in SwiftUI neu entwickelt (2020–2023): eine App für Cloud-Druck mit rund 300.000 Downloads, als Ersatz für die On-Premises-App ThinPrint.",
         "NFCReader für das Pull Printing von ezeep allein entwickelt: Der NFC-Tag des Druckers gibt den Auftrag frei, private Seiten bleiben nie im Fach liegen.",
         "Workplace und Teamplace, Apps zur Dateifreigabe, auf Swift und Combine umgestellt.",
         "iOS-Pipeline in GitLab CI/CD von Grund auf geschrieben, später Basis für Android; beide mit Sicherheitsscans.",
         "Rund 2 interne Builds pro Woche für TestFlight, die Grundlage der App-Store-Releases, und Google Play Alpha; verantwortlich für Code Signing.",
         "Android-Client des MDM, einen Device Policy Controller (DPC), gepflegt und die gesamte UI von XML auf Jetpack Compose umgestellt.",
-        "Rund 80% der 5.308 Tests geschrieben und jeden Lauf beschleunigt, ohne wiederholtes Setup und unnötiges Laden des Frameworks.",
+        "Rund 80% der 5.308 Tests geschrieben und sie 7-mal schneller gemacht, ohne wiederholtes Setup und unnötiges Laden des Frameworks.",
         "Die Pipeline überarbeitet: Software Bill of Materials (SBOM) ergänzt, die meiste Logik aus YAML und fastlane in getestete Skripte verlagert."
       ]
     },
