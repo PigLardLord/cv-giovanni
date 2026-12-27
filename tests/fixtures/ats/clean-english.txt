@@ -2,7 +2,7 @@ Giovanni Trovato
 Senior iOS Engineer
 Swift · SwiftUI · Enterprise Mobility · CI/CD · Agentic Development
 Bad Liebenstein, Thuringia, Germany · Remote only · available immediately
-trovato.giovanni@gmail.com · +39 329 8484 046
+trovato.giovanni@gmail.com · +49 173 2814970
 github.com/PigLardLord · linkedin.com/in/piglardlord · piglardlord.github.io/cv-giovanni
 EU citizen · no work permit needed in Germany
 
@@ -16,8 +16,9 @@ iOS Developer
 Cortado Mobile Solutions · Berlin (remote)
 August 2018 – November 2026 (8 years, 4 months)
 
-Enterprise mobility and device management, in a cross-functional Scrum team. Led
-the iOS architecture, modularisation and testing in a team of 2.
+Device management for hundreds of corporate customers and tens of thousands of
+devices, in a cross-functional Scrum team. Led the iOS architecture,
+modularisation and testing.
 Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with a
 modular Clean Architecture and TDD.
 Came up with and built its Dynamic Island download tracking (Live Activities);
