@@ -7,8 +7,8 @@ github.com/PigLardLord · linkedin.com/in/piglardlord · piglardlord.github.io/c
 EU citizen · no work permit needed in Germany
 
 Senior iOS Engineer with 11+ years in native mobile development, 8 of them in
-mobile device management (MDM). Leads iOS architecture in SwiftUI. Creator
-of PrestoCV, an open-source app. AI-driven development since 2025.
+mobile device management (MDM). Leads iOS architecture. Creator of
+PrestoCV, a SwiftUI app on the App Store. AI-driven development since 2025.
 
 Selected Impact
 Cortado MDM for iOS: ~30k downloads, 4 App Store Connect crash
@@ -35,8 +35,8 @@ printer's NFC tag releases the job, so private pages never sit in the tray.
 Moved file-sharing apps Workplace and Teamplace to Swift and Combine.
 Wrote the iOS GitLab CI/CD pipeline from scratch, later the base for
 Android's; both ran security scans.
-Shipped about 2 internal releases a week to TestFlight and Google Play
-alpha; managed code signing and provisioning.
+Shipped about 2 internal builds a week to TestFlight, the source of App
+Store releases, and Google Play alpha; managed code signing.
 Maintained the Android MDM client, a device policy controller (DPC), for
 about a year and migrated its entire UI from XML to Jetpack Compose.
 Wrote about 80% of its 5308 tests; sped up every run by removing
@@ -60,7 +60,7 @@ Networks, servers, NAS, security systems, website, Microsoft Access apps.
 
 Projects and Practice
 PrestoCV · creator and sole maintainer · open source · prestocv.app
-SwiftUI app for iPhone and iPad in 6 languages; no account, no tracking.
+Builds and releases it alone on the App Store: SwiftUI, in 6 languages.
 AI-driven development · Claude Code · since 2025 · mentored 2 developers
 Built a harness of rules, agent roles and automated checks: agents write
 and review the code, a person decides every merge.

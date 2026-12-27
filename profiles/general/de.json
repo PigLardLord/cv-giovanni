@@ -7,7 +7,7 @@
   "phone": "+39 329 8484 046",
   "availability": "Nur remote · ab sofort verfügbar",
   "workAuthorisation": "EU-Bürger · keine Arbeitserlaubnis für Deutschland erforderlich",
-  "profile": "Senior iOS Engineer mit über 11 Jahren nativer App-Entwicklung, davon 8 im Mobile Device Management (MDM). Verantwortlich für iOS-Architektur in SwiftUI. Entwickler von PrestoCV, einer Open-Source-App. Entwicklung mit KI-Agenten seit 2025.",
+  "profile": "Senior iOS Engineer mit über 11 Jahren nativer App-Entwicklung, davon 8 im Mobile Device Management (MDM). Verantwortlich für iOS-Architektur. Entwickler von PrestoCV, einer SwiftUI-App im App Store. Entwicklung mit KI-Agenten seit 2025.",
   "career_highlights": [
     "Cortado MDM für iOS: rund 30.000 Downloads, 4 Absturzberichte in App Store Connect seit 2021",
     "Cortado MDM für Android, 2026: Tests 7-mal schneller, von einer Spitze von 37,7 auf 5,2 Minuten",
@@ -28,7 +28,7 @@
         "NFCReader für das Pull Printing von ezeep allein entwickelt: Der NFC-Tag des Druckers gibt den Auftrag frei, private Seiten bleiben nie im Fach liegen.",
         "Workplace und Teamplace, Apps zur Dateifreigabe, auf Swift und Combine umgestellt.",
         "iOS-Pipeline in GitLab CI/CD von Grund auf geschrieben, später Basis für Android; beide mit Sicherheitsscans.",
-        "Rund 2 interne Releases pro Woche für TestFlight und Google Play Alpha; verantwortlich für Code Signing und Provisioning.",
+        "Rund 2 interne Builds pro Woche für TestFlight, die Grundlage der App-Store-Releases, und Google Play Alpha; verantwortlich für Code Signing.",
         "Android-Client des MDM, einen Device Policy Controller (DPC), gepflegt und die gesamte UI von XML auf Jetpack Compose umgestellt.",
         "Rund 80% der 5.308 Tests geschrieben und jeden Lauf beschleunigt, ohne wiederholtes Setup und unnötiges Laden des Frameworks.",
         "Die Pipeline überarbeitet: Software Bill of Materials (SBOM) ergänzt, die meiste Logik aus YAML und fastlane in getestete Skripte verlagert."
@@ -67,7 +67,7 @@
       "note": "Entwickler und alleiniger Maintainer · Open Source · prestocv.app",
       "url": "https://prestocv.app",
       "highlights": [
-        "SwiftUI-App für iPhone und iPad in 6 Sprachen; ohne Konto, ohne Tracking."
+        "Allein entwickelt und im App Store veröffentlicht: SwiftUI, in 6 Sprachen."
       ]
     },
     {
