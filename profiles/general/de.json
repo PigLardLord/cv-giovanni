@@ -10,7 +10,7 @@
   "profile": "Senior iOS Engineer: über 11 Jahre native App-Entwicklung, davon 8 im Mobile Device Management (MDM) für Unternehmen. Verantwortlich für Architektur, Tests und CI/CD in Swift und SwiftUI. Entwickler von PrestoCV, einer SwiftUI-App im App Store.",
   "career_highlights": [
     "Cortado MDM für iOS: rund 30.000 Downloads, 4 Absturzberichte in App Store Connect seit 2021",
-    "Cortado MDM für Android, 2026: Tests 7-mal schneller, von einer Spitze von 37,7 auf 5,2 Minuten: häufiger ausgeführt, bei geringeren CI-Kosten",
+    "Cortado MDM für Android, 2026: Tests 7-mal schneller, von einer Spitze von 37,7 auf 5,2 Minuten: häufiger ausgeführt, bei geringeren Pipeline-Kosten",
     "Derselbe Client: 1.040 → 5.308 Tests, Branch-Coverage 14% → 83%"
   ],
   "asOf": "2026-09",
