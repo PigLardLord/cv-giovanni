@@ -6,9 +6,9 @@ trovato.giovanni@gmail.com · +49 173 2814970
 github.com/PigLardLord · linkedin.com/in/piglardlord · piglardlord.github.io/cv-giovanni
 EU citizen · no work permit needed in Germany
 
-Senior iOS Engineer with 11+ years in native mobile development, 8 of them in
-mobile device management (MDM). Leads iOS architecture. Creator of PrestoCV, a
-SwiftUI app on the App Store. AI-driven development since 2025.
+Senior iOS Engineer: 11+ years in native mobile, 8 in enterprise mobile device
+management (MDM). Leads architecture, testing and CI/CD in Swift and SwiftUI.
+Creator of PrestoCV, a SwiftUI app on the App Store.
 
 Professional Experience
 
@@ -21,10 +21,10 @@ devices, in a cross-functional Scrum team. Led the iOS architecture,
 modularisation and testing.
 Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with a
 modular Clean Architecture and TDD.
-Came up with and built Dynamic Island tracking of background downloads (Live
-Activities); co-built App Intents for Siri and Shortcuts.
-Co-developed ezeep Blue from scratch in SwiftUI (2020–2023): cloud printing,
-~300k downloads, replacing the on-premises ThinPrint app.
+Came up with and built Dynamic Island download progress (Live Activities),
+visible outside the app; co-built App Intents for Siri and Shortcuts.
+Co-developed cloud printing app ezeep Blue from scratch in SwiftUI (2020–2023),
+replacing the on-premises ThinPrint app: ~300k downloads.
 Sole author of NFCReader, behind ezeep's pull printing: tapping the printer's
 NFC tag releases the job, so private pages never sit in the tray.
 Moved file-sharing app Teamplace to Swift and Combine, adding features.

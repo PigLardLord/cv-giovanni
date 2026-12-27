@@ -100,7 +100,7 @@ describe('where the CV answers', () => {
   });
 
   test('an answer names where it was found', () => {
-    expect(evidenceFor('Swift', matched).where).toBe('Cortado Mobile Solutions');
+    expect(evidenceFor('Swift', matched).where).toBe('profile');
     expect(evidenceFor('APIs', matched).where).toBe('the skills list');
     expect(evidenceFor('CoreML', matched).where).toBeNull();
   });
