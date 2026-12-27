@@ -7,11 +7,11 @@
   "phone": "+39 329 8484 046",
   "availability": "Nur remote · ab sofort verfügbar",
   "workAuthorisation": "EU-Bürger · keine Arbeitserlaubnis für Deutschland erforderlich",
-  "profile": "Senior iOS Engineer mit über 11 Jahren nativer App-Entwicklung, davon 8 im Mobile Device Management (MDM). Entwicklung mit KI-Agenten seit 2025. Entwickler von PrestoCV, einer Open-Source-App in SwiftUI im App Store.",
+  "profile": "Senior iOS Engineer mit über 11 Jahren nativer App-Entwicklung, davon 8 im Mobile Device Management (MDM). Verantwortlich für iOS-Architektur in SwiftUI. Entwickler von PrestoCV, einer Open-Source-App. Entwicklung mit KI-Agenten seit 2025.",
   "career_highlights": [
     "Cortado MDM für iOS: rund 30.000 Downloads, 4 Absturzberichte in App Store Connect seit 2021",
-    "ezeep Blue für iOS: rund 300.000 Downloads seit dem Release 2020",
-    "Cortado MDM für Android, 2026: 1.040 → 5.308 Tests, Branch-Coverage 14% → 83%"
+    "Cortado MDM für Android, 2026: Tests 7-mal schneller, von einer Spitze von 37,7 auf 5,2 Minuten",
+    "Derselbe Client: 1.040 → 5.308 Tests, Branch-Coverage 14% → 83%"
   ],
   "asOf": "2026-09",
   "relevant_experience": [
@@ -20,17 +20,17 @@
       "company": "Cortado Mobile Solutions",
       "location": "Berlin (remote)",
       "period": "08/2018 – 11/2026",
-      "summary": "Enterprise Mobility und Mobile Device Management in einem interdisziplinären Scrum-Team. Verantwortlich für die iOS-Architektur im Team von 2 und die internen Releases.",
+      "summary": "Enterprise Mobility und Mobile Device Management in einem interdisziplinären Scrum-Team. Verantwortlich für iOS-Architektur, Modularisierung und Tests im Team von 2.",
       "highlights": [
-        "Cortado MDM für iOS seit dem ersten Commit 2020 in SwiftUI entwickelt, mit Clean Architecture und TDD.",
+        "Cortado MDM für iOS seit dem ersten Commit 2020 in SwiftUI entwickelt, mit modularer Clean Architecture und TDD.",
         "Idee und Umsetzung der Download-Anzeige in der Dynamic Island (Live Activities); App Intents zur Verwaltung von Apps über Siri und Shortcuts.",
-        "ezeep Blue, eine App für Cloud-Druck, in Swift und SwiftUI neu entwickelt (2020–2023), als Ersatz für die On-Premises-App ThinPrint.",
+        "ezeep Blue, eine App für Cloud-Druck, in SwiftUI neu entwickelt (2020–2023): rund 300.000 Downloads, als Ersatz für die On-Premises-App ThinPrint.",
         "NFCReader für das Pull Printing von ezeep allein entwickelt: Der NFC-Tag des Druckers gibt den Auftrag frei, private Seiten bleiben nie im Fach liegen.",
         "Workplace und Teamplace, Apps zur Dateifreigabe, auf Swift und Combine umgestellt.",
         "iOS-Pipeline in GitLab CI/CD von Grund auf geschrieben, später Basis für Android; beide mit Sicherheitsscans.",
-        "Verantwortlich für Code Signing, Provisioning und Releases im App Store und bei Google Play.",
+        "Rund 2 interne Releases pro Woche für TestFlight und Google Play Alpha; verantwortlich für Code Signing und Provisioning.",
         "Android-Client des MDM, einen Device Policy Controller (DPC), gepflegt und die gesamte UI von XML auf Jetpack Compose umgestellt.",
-        "Rund 80% der 5.308 Tests geschrieben; Laufzeit von einer Spitze von 37,7 auf 5,2 Minuten gesenkt, ohne wiederholtes Setup und unnötiges Laden des Frameworks.",
+        "Rund 80% der 5.308 Tests geschrieben und jeden Lauf beschleunigt, ohne wiederholtes Setup und unnötiges Laden des Frameworks.",
         "Die Pipeline überarbeitet: Software Bill of Materials (SBOM) ergänzt, die meiste Logik aus YAML und fastlane in getestete Skripte verlagert."
       ]
     },
@@ -39,7 +39,7 @@
       "company": "Apparound",
       "location": "Pisa, Italien",
       "period": "09/2015 – 07/2018",
-      "summary": "B2B-Plattform zur Vertriebsautomatisierung für Außendienstteams großer Unternehmen.",
+      "summary": "Vertriebs-App, eingesetzt von Vodafone und Allianz; seit 2018 im Gartner Magic Quadrant.",
       "highlights": [
         "Offline-first-Funktionen für Android und eine wiederverwendbare UI-Komponentenbibliothek entwickelt."
       ]
@@ -72,7 +72,7 @@
     },
     {
       "name": "Entwicklung mit KI-Agenten",
-      "note": "Claude Code und weitere Agenten · seit 2025 · Mentor für 2 Entwickler",
+      "note": "Claude Code und weitere · seit 2025 · Mentor für 2 Entwickler",
       "highlights": [
         "Harness aus Regeln, Agentenrollen und automatischen Prüfungen aufgebaut: Agenten schreiben und prüfen den Code, über jeden Merge entscheidet ein Mensch."
       ]

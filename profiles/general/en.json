@@ -7,11 +7,11 @@
   "phone": "+39 329 8484 046",
   "availability": "Remote only · available immediately",
   "workAuthorisation": "EU citizen · no work permit needed in Germany",
-  "profile": "Senior iOS Engineer with 11+ years in native mobile development, 8 of them in mobile device management (MDM). AI-driven development since 2025. Creator of PrestoCV, an open-source SwiftUI app on the App Store.",
+  "profile": "Senior iOS Engineer with 11+ years in native mobile development, 8 of them in mobile device management (MDM). Leads iOS architecture in SwiftUI. Creator of PrestoCV, an open-source app. AI-driven development since 2025.",
   "career_highlights": [
     "Cortado MDM for iOS: ~30k downloads, 4 App Store Connect crash reports since 2021",
-    "ezeep Blue for iOS: ~300k downloads since its 2020 release",
-    "Cortado MDM for Android, 2026: 1040 → 5308 tests, branch coverage 14% → 83%"
+    "Cortado MDM for Android, 2026: tests 7 times faster, from a 37.7-minute peak to 5.2 minutes",
+    "The same client: 1040 → 5308 tests, branch coverage 14% → 83%"
   ],
   "asOf": "2026-09",
   "relevant_experience": [
@@ -20,17 +20,17 @@
       "company": "Cortado Mobile Solutions",
       "location": "Berlin (remote)",
       "period": "August 2018 – November 2026",
-      "summary": "Enterprise mobility and device management, in a cross-functional Scrum team. Led the iOS architecture in a team of 2 and ran the internal releases.",
+      "summary": "Enterprise mobility and device management, in a cross-functional Scrum team. Led the iOS architecture, modularisation and testing in a team of 2.",
       "highlights": [
-        "Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with Clean Architecture and TDD.",
+        "Built Cortado MDM for iOS in SwiftUI from the first commit in 2020, with a modular Clean Architecture and TDD.",
         "Came up with and built its Dynamic Island download tracking (Live Activities); built App Intents to manage apps from Siri and Shortcuts.",
-        "Built ezeep Blue, a cloud printing app, from scratch in Swift and SwiftUI (2020–2023), replacing the on-premises ThinPrint app.",
+        "Built ezeep Blue, a cloud printing app, from scratch in SwiftUI (2020–2023): ~300k downloads, replacing the on-premises ThinPrint app.",
         "Sole author of NFCReader, behind ezeep's pull printing: tapping the printer's NFC tag releases the job, so private pages never sit in the tray.",
         "Moved file-sharing apps Workplace and Teamplace to Swift and Combine.",
         "Wrote the iOS GitLab CI/CD pipeline from scratch, later the base for Android's; both ran security scans.",
-        "Managed code signing, provisioning, App Store and Google Play releases.",
+        "Shipped about 2 internal releases a week to TestFlight and Google Play alpha; managed code signing and provisioning.",
         "Maintained the Android MDM client, a device policy controller (DPC), for about a year and migrated its entire UI from XML to Jetpack Compose.",
-        "Wrote about 80% of its 5308 tests; cut their runtime from a 37.7-minute peak to 5.2 by removing repeated setup and needless framework loading.",
+        "Wrote about 80% of its 5308 tests; sped up every run by removing repeated setup and needless framework loading.",
         "Reworked its pipeline: added software bill of materials (SBOM) generation, moved most logic from YAML and fastlane into tested scripts."
       ]
     },
@@ -39,7 +39,7 @@
       "company": "Apparound",
       "location": "Pisa, Italy",
       "period": "September 2015 – July 2018",
-      "summary": "B2B sales-automation platform for enterprise field sales teams.",
+      "summary": "Sales app used by Vodafone and Allianz; Gartner Magic Quadrant since 2018.",
       "highlights": [
         "Built offline-first Android features and a reusable UI component library."
       ]
@@ -72,7 +72,7 @@
     },
     {
       "name": "AI-driven development",
-      "note": "Claude Code and other agents · since 2025 · mentored 2 developers",
+      "note": "Claude Code and others · since 2025 · mentored 2 developers",
       "highlights": [
         "Built a harness of rules, agent roles and automated checks: agents write and review the code, a person decides every merge."
       ]

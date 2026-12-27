@@ -231,7 +231,7 @@ describe('the printed page, in the order poppler reads it', () => {
     for (const achievement of written) expect(first.bodyText).toContain(achievement);
     expect(first.bodyText).not.toContain('Mobile Developer at Apparound');
     expect(first.bodyText).not.toContain('September 2015');
-    expect(second.bodyText).toContain('B2B sales-automation platform');
+    expect(second.bodyText).toMatch(/^(Sales app used by|B2B sales-automation platform)/);
     expect(second.bodyText).not.toContain('staged rollout');
   });
 

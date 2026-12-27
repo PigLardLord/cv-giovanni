@@ -7,7 +7,7 @@ Layouts: 1
 
 | Layout | Pages | Score | Worst side margin | Room left |
 |---|---:|---:|---:|---|
-| technical | 2 | 29/29 | 33.5mm | p1 32.3pt · p2 4.0pt ⚠ |
+| technical | 2 | 29/29 | 33.5mm | p1 17.3pt · p2 4.0pt ⚠ |
 
 Room left is the space between each page's lowest line and its 33pt bottom margin. A page
 with less than one 15.4pt line of running text free is marked ⚠: on the last page the
