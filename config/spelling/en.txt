@@ -28,6 +28,7 @@ Fastlane # tool
 Gartner # analyst firm
 GitLab # product
 Gradle # tool
+handedly # single-handedly, which the dictionary does not split
 IoT
 Jetpack # Android Jetpack
 JUnit # tool

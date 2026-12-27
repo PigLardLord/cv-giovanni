@@ -27,11 +27,12 @@
         "ezeep Blue in SwiftUI von Grund auf mitentwickelt (2020–2023): eine App für Cloud-Druck mit rund 300.000 Downloads, als Ersatz für die On-Premises-App ThinPrint.",
         "NFCReader für das Pull Printing von ezeep allein entwickelt: Der NFC-Tag des Druckers gibt den Auftrag frei, private Seiten bleiben nie im Fach liegen.",
         "Filesharing-App Teamplace auf Swift und Combine umgestellt und erweitert.",
-        "iOS-Pipeline in GitLab CI/CD von Grund auf geschrieben, später Basis für Android; beide mit Sicherheitsscans.",
+        "iOS-Pipeline in GitLab CI/CD von Grund auf geschrieben, später Basis für Android.",
         "Rund 2 interne Builds pro Woche für TestFlight, die Grundlage der App-Store-Releases, und Google Play Alpha; verantwortlich für Code Signing.",
-        "Android-Client des MDM, einen Device Policy Controller (DPC), gepflegt und die gesamte UI von XML auf Jetpack Compose umgestellt.",
-        "Rund 80% der 5.308 Tests geschrieben und sie 7-mal schneller gemacht, ohne wiederholtes Setup und unnötiges Laden des Frameworks.",
-        "Deren Pipeline überarbeitet: die für die ISO-27001-Zertifizierung nötige Software Bill of Materials (SBOM) ergänzt, den Großteil der Logik in getestete Skripte verlagert."
+        "Android-Client des MDM, einen Device Policy Controller (DPC), allein auf Jetpack Compose umgestellt und dabei die Architektur überarbeitet.",
+        "Rund 80% der 5.308 Tests geschrieben und sie 7-mal schneller gemacht.",
+        "Deren Pipeline überarbeitet: die für die ISO-27001-Zertifizierung nötige Software Bill of Materials (SBOM) ergänzt, den Großteil der Logik in getestete Skripte verlagert.",
+        "Gegenseitige Code- und Sicherheitsreviews; Dependency-Track für die Lieferkette."
       ]
     },
     {
@@ -191,6 +192,9 @@
         },
         {
           "name": "SBOM"
+        },
+        {
+          "name": "Dependency-Track"
         }
       ]
     },
