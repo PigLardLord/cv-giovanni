@@ -7,10 +7,10 @@
   "phone": "+49 173 2814970",
   "availability": "Nur remote · ab sofort verfügbar",
   "workAuthorisation": "EU-Bürger · keine Arbeitserlaubnis für Deutschland erforderlich",
-  "profile": "Senior iOS Engineer mit über 11 Jahren nativer App-Entwicklung, davon 8 im Mobile Device Management (MDM). Verantwortlich für iOS-Architektur. Entwickler von PrestoCV, einer SwiftUI-App im App Store. Entwicklung mit KI-Agenten seit 2025.",
+  "profile": "Senior iOS Engineer: über 11 Jahre native App-Entwicklung, davon 8 im Mobile Device Management (MDM) für Unternehmen. Verantwortlich für Architektur, Tests und CI/CD in Swift und SwiftUI. Entwickler von PrestoCV, einer SwiftUI-App im App Store.",
   "career_highlights": [
     "Cortado MDM für iOS: rund 30.000 Downloads, 4 Absturzberichte in App Store Connect seit 2021",
-    "Cortado MDM für Android, 2026: Tests 7-mal schneller, von einer Spitze von 37,7 auf 5,2 Minuten",
+    "Cortado MDM für Android, 2026: Tests 7-mal schneller, von einer Spitze von 37,7 auf 5,2 Minuten: häufiger ausgeführt, bei geringeren Pipeline-Kosten",
     "Derselbe Client: 1.040 → 5.308 Tests, Branch-Coverage 14% → 83%"
   ],
   "asOf": "2026-09",
@@ -23,8 +23,8 @@
       "summary": "Mobile Device Management für Hunderte Firmenkunden und Zehntausende Geräte, in einem interdisziplinären Scrum-Team. Verantwortlich für iOS-Architektur, Modularisierung und Tests.",
       "highlights": [
         "Cortado MDM für iOS seit dem ersten Commit 2020 in SwiftUI entwickelt, mit modularer Clean Architecture und TDD.",
-        "Idee und Umsetzung der Dynamic-Island-Anzeige, mit der Nutzer Downloads im Hintergrund verfolgen (Live Activities); App Intents für Siri und Shortcuts mitentwickelt.",
-        "ezeep Blue in SwiftUI von Grund auf mitentwickelt (2020–2023): eine App für Cloud-Druck mit rund 300.000 Downloads, als Ersatz für die On-Premises-App ThinPrint.",
+        "Idee und Umsetzung der Download-Anzeige in der Dynamic Island (Live Activities), auch außerhalb der App sichtbar; App Intents für Siri und Shortcuts mitentwickelt.",
+        "Cloud-Druck-App ezeep Blue in SwiftUI von Grund auf mitentwickelt (2020–2023), als Ersatz für die On-Premises-App ThinPrint: rund 300.000 Downloads.",
         "NFCReader für das Pull Printing von ezeep allein entwickelt: Der NFC-Tag des Druckers gibt den Auftrag frei, private Seiten bleiben nie im Fach liegen.",
         "Filesharing-App Teamplace auf Swift und Combine umgestellt und erweitert.",
         "iOS-Pipeline in GitLab CI/CD von Grund auf geschrieben, später Basis für Android.",
