@@ -1,0 +1,20 @@
+name: Snippet check (temporary)
+on:
+  push:
+    branches: [tmp/snippet-check]
+permissions:
+  contents: read
+jobs:
+  mac:
+    runs-on: macos-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with: { persist-credentials: false }
+      - run: swift --version
+      - run: swift build
+      - run: swift test
+      - name: Build for iOS
+        run: |
+          xcodebuild -version
+          for f in WrongWay RightWay; do xcrun --sdk iphoneos swiftc -swift-version 6 -typecheck -target arm64-apple-ios17.0 Sources/$f/*.swift && echo "$f iOS ok"; done
